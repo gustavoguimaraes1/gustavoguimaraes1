@@ -1,10 +1,5 @@
 <div align="center">
-
-### Artificial Intelligence • Front-end • Linux • Machine Learning
-
 </div>
-
----
 
 ## Sobre mim
 
