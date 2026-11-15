@@ -1,4 +1,7 @@
 <div align="center">
+
+### Construir • Abstrair • Imaginar • Aprofundar
+
 </div>
 
 ## Sobre mim
@@ -13,7 +16,6 @@ Também sou entusiasta de **linguagens de programação, Linux e software livre*
 
 Atualmente, concentro meus estudos em **Python, desenvolvimento web e fundamentos de Inteligência Artificial**, buscando transformar teoria em projetos práticos.
 
----
 
 <div align="center">
 
@@ -31,101 +33,6 @@ Atualmente, concentro meus estudos em **Python, desenvolvimento web e fundamento
 <img src="https://img.shields.io/badge/Linux-C6FF3D?style=for-the-badge&logo=linux&logoColor=151515"/>
 
 </div>
-
----
-<div align="center">
-  
-# Development Tools
-
-<table>
-<tr>
-
-<td align="center" width="50%">
-
-### Main Language
-
-<img src="https://skillicons.dev/icons?i=python" width="56"/>
-
-<br>
-
-**Python**
-
-</td>
-
-<td align="center" width="50%">
-
-### Linux
-
-<img src="https://skillicons.dev/icons?i=arch" width="56"/>
-
-<br>
-
-**Current:** Arch Linux  
-**Next:** Void Linux
-
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center" width="10%">
-
-### Front-end
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite" />
-
-<br><br>
-
-**HTML • CSS • JavaScript • React • Tailwind CSS • Vite**
-
-</td>
-
-<td align="center" width="10%">
-
-### Development
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm" />
-
-<br><br>
-
-**Git • GitHub • VS Code • npm**
-
-</td>
-
-</tr>
-</table>
-
-</div>
-
----
-
-<div align="center">
-
-## Front-end Ecosystem
-
-<img src="https://img.shields.io/badge/Motion-C6FF3D?style=for-the-badge&logo=framer&logoColor=151515"/>
-<img src="https://img.shields.io/badge/Vercel-C6FF3D?style=for-the-badge&logo=vercel&logoColor=151515"/>
-<img src="https://img.shields.io/badge/Firebase-C6FF3D?style=for-the-badge&logo=firebase&logoColor=151515"/>
-
-</div>
-
----
-
-<div align="center">
-
-## Linux Experience
-
-<img src="https://img.shields.io/badge/Ubuntu-C6FF3D?style=flat-square&logo=ubuntu&logoColor=151515"/>
-<img src="https://img.shields.io/badge/Lubuntu-C6FF3D?style=flat-square&logo=lubuntu&logoColor=151515"/>
-<img src="https://img.shields.io/badge/Xubuntu-C6FF3D?style=flat-square&logo=xubuntu&logoColor=151515"/>
-<img src="https://img.shields.io/badge/MX%20Linux-C6FF3D?style=flat-square&logo=linux&logoColor=151515"/>
-<img src="https://img.shields.io/badge/Linux%20Mint-C6FF3D?style=flat-square&logo=linuxmint&logoColor=151515"/>
-<img src="https://img.shields.io/badge/Arch%20Linux-C6FF3D?style=flat-square&logo=archlinux&logoColor=151515"/>
-
-</div>
-
----
 
 # Projetos
 
@@ -164,7 +71,5 @@ Projeto desenvolvido para representar digitalmente o **InnovaLab**, com foco em 
 </table>
 
 <div align="center">
-
-### Construir • Abstrair • Imaginar • Aprofundar
 
 </div>
