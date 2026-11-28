@@ -41,7 +41,6 @@
 
 - **Artificial Intelligence:** fundamentos, modelos e aplicações de IA.
 - **Machine Learning:** classificação, reconhecimento de padrões e experimentação.
-- **Mathematics:** Cálculo, Álgebra Linear, Probabilidade e Estatística para computação.
 - **Quantum Computing:** fundamentos quânticos e exploração de Quantum Machine Learning.
 - **Systems:** Linux, Shell, sistemas operacionais, arquitetura e software livre.
 
@@ -49,10 +48,10 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&hide_border=true&bg_color=080B08&title_color=F2F2F2&icon_color=BDBDBD&text_color=E0E0E0&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&bg_color=080B08&title_color=F2F2F2&text_color=E0E0E0" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gustavoguimaraes1&show_icons=true&hide_border=true&bg_color=080B08&title_color=F2F2F2&icon_color=BDBDBD&text_color=E0E0E0&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gustavoguimaraes1&layout=compact&hide_border=true&bg_color=080B08&title_color=F2F2F2&text_color=E0E0E0" />
 
-<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO&hide_border=true&background=080808&ring=F2F2F2&fire=BDBDBD&currStreakLabel=F2F2F2&sideLabels=E0E0E0&currStreakNum=E0E0E0&sideNums=E0E0E0&dates=888888" />
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=gustavoguimaraes1&hide_border=true&background=080808&ring=F2F2F2&fire=BDBDBD&currStreakLabel=F2F2F2&sideLabels=E0E0E0&currStreakNum=E0E0E0&sideNums=E0E0E0&dates=888888" />
 
 </div>
 
@@ -60,6 +59,4 @@
 
 <div align="center">
   <code>gustavo@archlinux:~$ exit</code>
-  <br/><br/>
-  <sub>Construindo, estudando e explorando computação · Open Source</sub>
 </div>
