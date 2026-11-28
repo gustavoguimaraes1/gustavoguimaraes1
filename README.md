@@ -3,24 +3,10 @@
   <a href="https://github.com/gustavoguimaraes1">
     <img src="hero.svg" width="100%" alt="Gustavo Guimarães — AI student, UNIX-inspired terminal banner" />
   </a>
-  <br />
-  <a href="https://github.com/SEU_USUARIO"><img src="https://img.shields.io/badge/github-repositories-f2f2f2?style=for-the-badge&logo=github&logoColor=080808&labelColor=080808" /></a>
-  <a href="LINK_LINKEDIN"><img src="https://img.shields.io/badge/linkedin-connect-f2f2f2?style=for-the-badge&logo=linkedin&logoColor=080808&labelColor=080808" /></a>
-  <a href="mailto:SEU_EMAIL"><img src="https://img.shields.io/badge/email-contact-bdbdbd?style=for-the-badge&logo=gmail&logoColor=080808&labelColor=080808" /></a>
 </div>
 
-<div align="center">
-  <h3>Construir · Abstrair · Imaginar · Aprofundar</h3>
-  <code>ARTIFICIAL INTELLIGENCE</code> · <code>LINUX</code> · <code>OPEN SOURCE</code> · <code>RESEARCH</code>
-</div>
+<img src="section-about.svg" width="100%" alt="01. sobre" />
 
----
-
-<img src="assets/section-about.svg" width="100%" alt="01. sobre" />
-
-```sh
-gustavo@archlinux:~$ cat ~/about/README.md
-```
 
 Olá, sou **Gustavo Guimarães**, estudante de **Bacharelado em Inteligência Artificial na UFOPA**, em Santarém, Pará, e integrante do **InnovaLab**, atuando com desenvolvimento Front-end e ampliando meus estudos em Back-end.
 
