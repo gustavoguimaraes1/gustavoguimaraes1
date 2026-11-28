@@ -9,29 +9,15 @@
 
 <img src="section-projects.svg" width="100%" alt="02. projetos" />
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>InnovaLab</h3>
-<p>Plataforma web do laboratório, com foco em interface, responsividade, experiência do usuário e integração de serviços.</p>
-<p><b>Stack</b><br/><code>React</code> <code>Vite</code> <code>Tailwind CSS</code> <code>Motion</code> <code>Firebase</code></p>
-<a href="https://innovalab-ufopa.vercel.app/">[ abrir projeto ↗ ]</a> · <a href="LINK_REPO_INNOVALAB">[ código ]</a>
-</td>
-<td width="50%" valign="top">
-<h3>Derivadas Numéricas</h3>
-<p>Projeto acadêmico de cálculo numérico: aproximação de derivadas, análise de erros, gráficos e método de Newton-Raphson.</p>
-<p><b>Stack</b><br/><code>Python</code> <code>Pandas</code> <code>Matplotlib</code></p>
-<a href="LINK_REPO_DERIVADAS">[ código ↗ ]</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>Tetris — POO</h3>
-<p>Implementação de Tetris explorando orientação a objetos, com versão em terminal e interface gráfica.</p>
-<p><b>Stack</b><br/><code>Python</code> <code>OOP</code> <code>Tkinter</code></p>
-<a href="LINK_REPO_TETRIS">[ código ↗ ]</a>
-</td>
-</table>
+<p align="center">
+  <img src="innovalab.svg" width="49%" />
+  <img src="derivadas.svg" width="49%" />
+</p>
+
+<p align="center">
+  <img src="tetris.svg" width="49%" />
+  <img src="ash.svg" width="49%" />
+</p>
 
 <img src="section-stack.svg" width="100%" alt="03. stack" />
 
