@@ -7,20 +7,7 @@
 
 <img src="section-about.svg" width="100%" alt="01. sobre" />
 
-
-Olá, sou **Gustavo Guimarães**, estudante de **Bacharelado em Inteligência Artificial na UFOPA**, em Santarém, Pará, e integrante do **InnovaLab**, atuando com desenvolvimento Front-end e ampliando meus estudos em Back-end.
-
-Tenho interesse em entender a computação além das ferramentas: seus fundamentos matemáticos, sistemas, algoritmos e como tudo se conecta.
-
-Meus interesses incluem **Machine Learning, reconhecimento de gestos e padrões, desenvolvimento Full-stack, Computação Quântica, Linux e software livre**. Atualmente estudo Python, desenvolvimento web e fundamentos de IA, buscando transformar teoria em experimentos e projetos práticos.
-
----
-
-<img src="assets/section-projects.svg" width="100%" alt="02. projetos" />
-
-```sh
-gustavo@archlinux:~$ ls -la ~/projects/
-```
+<img src="section-projects.svg" width="100%" alt="02. projetos" />
 
 <table>
 <tr>
@@ -44,22 +31,9 @@ gustavo@archlinux:~$ ls -la ~/projects/
 <p><b>Stack</b><br/><code>Python</code> <code>OOP</code> <code>Tkinter</code></p>
 <a href="LINK_REPO_TETRIS">[ código ↗ ]</a>
 </td>
-<td width="50%" valign="top">
-<h3>ASH — Geospatial</h3>
-<p>Projeto de exploração geoespacial e visualização de dados territoriais, com interface web para comparação e análise.</p>
-<p><b>Stack</b><br/><code>Next.js</code> <code>JavaScript</code> <code>Geospatial</code></p>
-<a href="https://ash-geospatial.vercel.app/">[ abrir ↗ ]</a> · <a href="LINK_REPO_ASH">[ código ]</a>
-</td>
-</tr>
 </table>
 
----
-
-<img src="assets/section-stack.svg" width="100%" alt="03. stack" />
-
-```sh
-gustavo@archlinux:~$ cat ~/system/technologies.txt
-```
+<img src="section-stack.svg" width="100%" alt="03. stack" />
 
 <div align="center">
 
@@ -77,13 +51,7 @@ gustavo@archlinux:~$ cat ~/system/technologies.txt
 
 </div>
 
----
-
-<img src="assets/section-research.svg" width="100%" alt="04. research and learning" />
-
-```sh
-gustavo@archlinux:~$ cat ~/research/interests.md
-```
+<img src="section-research.svg" width="100%" alt="04. research and learning" />
 
 - **Artificial Intelligence:** fundamentos, modelos e aplicações de IA.
 - **Machine Learning:** classificação, reconhecimento de padrões e experimentação.
@@ -91,9 +59,7 @@ gustavo@archlinux:~$ cat ~/research/interests.md
 - **Quantum Computing:** fundamentos quânticos e exploração de Quantum Machine Learning.
 - **Systems:** Linux, Shell, sistemas operacionais, arquitetura e software livre.
 
----
-
-<img src="assets/section-stats.svg" width="100%" alt="05. GitHub stats" />
+<img src="section-stats.svg" width="100%" alt="05. GitHub stats" />
 
 <div align="center">
 
