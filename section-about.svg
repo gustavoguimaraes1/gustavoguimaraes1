@@ -24,7 +24,7 @@
   <!-- Content -->
 <text fill="#f2f2f2"
       font-family="monospace"
-      font-size="16">
+      font-size="16.5">
 
   <tspan x="30" y="90" textLength="1140" lengthAdjust="spacing">Olá, sou Gustavo Guimarães, estudante de Bacharelado em Inteligência Artificial, na UFOPA, em Santarém, Pará,</tspan>
 
