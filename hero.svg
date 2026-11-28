@@ -6,7 +6,7 @@
 <rect width="1200" height="390" rx="3" fill="#080808"/><rect width="1200" height="390" fill="url(#grid)"/>
 <rect x="3" y="3" width="1194" height="384" fill="none" stroke="#404040" stroke-width="2"/>
 <rect x="3" y="3" width="1194" height="32" fill="#111111"/><path d="M3 35H1197" stroke="#404040"/>
-<text x="20" y="24" fill="#f2f2f2" font-family="monospace" font-size="15">[0] gustavo@archlinux: ~</text>
+<text x="20" y="24" fill="#f2f2f2" font-family="monospace" font-size="15">[0] gustavo@alinux: ~</text>
 <!-- UNIX square block -->
 <rect x="50" y="100" width="180" height="180"
       fill="#080808"
