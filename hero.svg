@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+<defs>
+ <filter id="glow"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#202020" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="390" rx="3" fill="#080808"/><rect width="1200" height="390" fill="url(#grid)"/>
+<rect x="3" y="3" width="1194" height="384" fill="none" stroke="#404040" stroke-width="2"/>
+<rect x="3" y="3" width="1194" height="32" fill="#111111"/><path d="M3 35H1197" stroke="#404040"/>
+<text x="20" y="24" fill="#f2f2f2" font-family="monospace" font-size="15">[0] gustavo@archlinux: ~</text>
+<text x="1110" y="24" fill="#606060" font-family="monospace" font-size="14">[_] [□] [x]</text>
+<text x="50" y="122" fill="#f2f2f2" font-family="monospace" font-size="16" filter="url(#glow)">┌──────────────────┐</text>
+<text x="50" y="153" fill="#f2f2f2" font-family="monospace" font-size="16" filter="url(#glow)">│  GNU / UNIX     │</text>
+<text x="50" y="184" fill="#f2f2f2" font-family="monospace" font-size="16" filter="url(#glow)">│   ┌────────┐    │</text>
+<text x="50" y="215" fill="#f2f2f2" font-family="monospace" font-size="16" filter="url(#glow)">│   │  G G  │    │</text>
+<text x="50" y="246" fill="#f2f2f2" font-family="monospace" font-size="16" filter="url(#glow)">│   └────────┘    │</text>
+<text x="50" y="277" fill="#f2f2f2" font-family="monospace" font-size="16" filter="url(#glow)">└──────────────────┘</text>
+<text x="75" y="310" fill="#bdbdbd" font-family="monospace" font-size="13">[ open source · linux · research ]</text>
+<text x="450" y="82" fill="#bdbdbd" font-family="monospace" font-size="17">gustavo@archlinux:~$ whoami</text>
+<text x="450" y="126" fill="#f2f2f2" font-family="monospace" font-size="35" font-weight="bold" filter="url(#glow)">Gustavo Guimarães<tspan fill="#f2f2f2">▋</tspan></text>
+<path d="M450 148H1150" stroke="#404040" stroke-width="2" stroke-dasharray="4 5"/>
+<g font-family="monospace" font-size="18">
+<text x="450" y="184" fill="#bdbdbd">curso</text><text x="585" y="184" fill="#f2f2f2">Bacharelado em Inteligência Artificial</text>
+<text x="450" y="218" fill="#bdbdbd">instituição</text><text x="585" y="218" fill="#f2f2f2">UFOPA · Santarém, Pará</text>
+<text x="450" y="252" fill="#bdbdbd">atuação</text><text x="585" y="252" fill="#f2f2f2">InnovaLab · Front-end Development</text>
+<text x="450" y="286" fill="#bdbdbd">interesses</text><text x="585" y="286" fill="#f2f2f2">AI · ML · Linux · Quantum Computing</text>
+<text x="450" y="320" fill="#bdbdbd">stack</text><text x="585" y="320" fill="#f2f2f2">Python · JavaScript · React · Git</text>
+</g>
+<text x="450" y="362" fill="#f2f2f2" font-family="monospace" font-size="16">$ echo "construindo, estudando e explorando computação"</text>
+</svg>
