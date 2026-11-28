@@ -33,10 +33,10 @@
 <text x="450" y="126" fill="#f2f2f2" font-family="monospace" font-size="35" font-weight="bold" filter="url(#glow)">Gustavo Guimarães<tspan fill="#f2f2f2">▋</tspan></text>
 <path d="M450 148H1150" stroke="#404040" stroke-width="2" stroke-dasharray="4 5"/>
 <g font-family="monospace" font-size="18">
-<text x="450" y="184" fill="#bdbdbd">curso</text><text x="585" y="184" fill="#f2f2f2">Bacharelado em Inteligência Artificial</text>
-<text x="450" y="218" fill="#bdbdbd">instituição</text><text x="585" y="218" fill="#f2f2f2">UFOPA · Santarém, Pará</text>
-<text x="450" y="252" fill="#bdbdbd">atuação</text><text x="585" y="252" fill="#f2f2f2">InnovaLab · Front-end Development</text>
-<text x="450" y="286" fill="#bdbdbd">interesses</text><text x="585" y="286" fill="#f2f2f2">AI · ML · Linux · Quantum Computing</text>
-<text x="450" y="320" fill="#bdbdbd">stack</text><text x="585" y="320" fill="#f2f2f2">Python · JavaScript · React · Git</text>
+<text x="450" y="184" fill="#bdbdbd">Curso</text><text x="585" y="184" fill="#f2f2f2">Bacharelado em Inteligência Artificial</text>
+<text x="450" y="218" fill="#bdbdbd">Instituição</text><text x="585" y="218" fill="#f2f2f2">UFOPA · Santarém, Pará</text>
+<text x="450" y="252" fill="#bdbdbd">Atuação</text><text x="585" y="252" fill="#f2f2f2">InnovaLab · Front-end Development</text>
+<text x="450" y="286" fill="#bdbdbd">Interesses</text><text x="585" y="286" fill="#f2f2f2">AI · ML · Linux · Quantum Computing</text>
+<text x="450" y="320" fill="#bdbdbd">Stack</text><text x="585" y="320" fill="#f2f2f2">Python · JavaScript · React · Git</text>
 </g>
 </svg>
