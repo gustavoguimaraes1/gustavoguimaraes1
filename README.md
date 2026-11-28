@@ -58,5 +58,4 @@
 ---
 
 <div align="center">
-  <code>gustavo@archlinux:~$ exit</code>
 </div>
