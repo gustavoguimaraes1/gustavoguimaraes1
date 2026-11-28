@@ -22,23 +22,15 @@
 
   <!-- Content -->
   <text x="30" y="90"
-        fill="#f2f2f2"
-        font-family="monospace"
-        font-size="16">
+      fill="#f2f2f2"
+      font-family="monospace"
+      font-size="16">
 
-    <tspan x="30" dy="0">Olá, sou Gustavo Guimarães, estudante de Bacharelado em Inteligência Artificial</tspan>
-    <tspan x="30" dy="26">na UFOPA, em Santarém, Pará, e integrante do InnovaLab, onde atuo com</tspan>
-    <tspan x="30" dy="26">desenvolvimento Front-end e venho aprofundando meus estudos em Back-end.</tspan>
-
-    <tspan x="30" dy="38">Tenho interesse em compreender a computação além das ferramentas, explorando</tspan>
-    <tspan x="30" dy="26">seus fundamentos matemáticos, sistemas, algoritmos e as conexões entre</tspan>
-    <tspan x="30" dy="26">diferentes áreas.</tspan>
-
-    <tspan x="30" dy="38">Meus interesses incluem Machine Learning, reconhecimento de gestos e padrões,</tspan>
-    <tspan x="30" dy="26">desenvolvimento Full-stack, Computação Quântica, Linux e software livre.</tspan>
-    <tspan x="30" dy="26">Atualmente, estudo Python, desenvolvimento web e fundamentos de IA, buscando</tspan>
-    <tspan x="30" dy="26">transformar teoria em experimentos, projetos e aplicações práticas.</tspan>
-
+       <tspan x="30" dy="0">Olá, sou Gustavo Guimarães, estudante de Bacharelado em Inteligência Artificial, na UFOPA, em Santarém, Pará, e integrante do InnovaLab, onde atuo com</tspan>
+       <tspan x="30" dy="26">desenvolvimento Front-end e venho aprofundando meus estudos em Back-end. Tenho interesse em compreender a computação além das ferramentas, explorando</tspan>
+       <tspan x="30" dy="26">seus fundamentos matemáticos, sistemas, algoritmos e as conexões entre diferentes áreas.</tspan>
+       <tspan x="30" dy="38">Meus interesses incluem Machine Learning, reconhecimento de gestos e padrões, desenvolvimento Full-stack, Computação Quântica, Linux e software livre.</tspan>
+       <tspan x="30" dy="26">Atualmente, estudo Python, desenvolvimento web e fundamentos de IA, buscando transformar teoria em experimentos, projetos e aplicações práticas.</tspan>
   </text>
 
 </svg>
