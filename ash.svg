@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="240" viewBox="0 0 580 240">
+  <rect width="580" height="240" fill="#080808"/>
+  <rect x="1" y="1" width="578" height="238" fill="none" stroke="#404040"/>
+  <rect x="1" y="1" width="578" height="32" fill="#111111"/>
+  <path d="M1 33H579" stroke="#404040"/>
+  <text x="18" y="22" fill="#bdbdbd" font-family="monospace" font-size="13">[04] project://ash-geospatial</text>
+  <text x="550" y="22" fill="#606060" font-family="monospace" font-size="13">[_]</text>
+  <text x="24" y="70" fill="#f2f2f2" font-family="monospace" font-size="23" font-weight="bold">ASH — Geospatial</text>
+  <text x="24" y="100" fill="#bdbdbd" font-family="monospace" font-size="13">
+    <tspan x="24" dy="0">Experimento web para exploração geoespacial e</tspan>
+    <tspan x="24" dy="20">comparação visual de imagens e dados, com foco</tspan>
+    <tspan x="24" dy="20">em interfaces para análise de mapas.</tspan>
+  </text>
+  <path d="M24 155H556" stroke="#404040"/>
+  <text x="24" y="177" fill="#606060" font-family="monospace" font-size="12">STACK</text>
+  <text x="24" y="197" fill="#f2f2f2" font-family="monospace" font-size="12">Next.js · React · GIS · Geospatial</text>
+  <a href="https://ash-geospatial.vercel.app/" target="_blank">
+    <text x="24" y="222" fill="#f2f2f2" font-family="monospace" font-size="13">[ abrir projeto ↗ ]</text>
+  </a>
+</svg>
