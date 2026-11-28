@@ -27,8 +27,8 @@
       text-anchor="middle"
       fill="#f2f2f2"
       font-family="monospace"
-      font-size="38"
-      font-weight="bold">G G</text>
+      font-size="20"
+      font-weight="bold">sudo rm -rf /</text>
 
 <text x="140" y="258"
       text-anchor="middle"
