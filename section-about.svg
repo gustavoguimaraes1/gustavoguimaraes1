@@ -1,1 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="58" viewBox="0 0 1200 58"><rect width="1200" height="58" fill="#080808"/><rect x="2" y="2" width="1196" height="54" fill="none" stroke="#404040"/><text x="22" y="36" fill="#bdbdbd" font-family="monospace" font-size="22">01.</text><text x="70" y="36" fill="#f2f2f2" font-family="monospace" font-size="22">sobre</text><text x="1150" y="35" fill="#606060" font-family="monospace" font-size="14">[ _ ] [ x ]</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="260"
+     viewBox="0 0 1200 260">
+
+  <rect width="1200" height="260" fill="#080808"/>
+
+  <rect x="2" y="2" width="1196" height="256"
+        fill="none" stroke="#404040"/>
+
+  <!-- Header -->
+  <text x="22" y="36" fill="#bdbdbd"
+        font-family="monospace" font-size="22">01.</text>
+
+  <text x="70" y="36" fill="#f2f2f2"
+        font-family="monospace" font-size="22">sobre</text>
+
+  <text x="1150" y="35" fill="#606060"
+        font-family="monospace" font-size="14">[ _ ] [ x ]</text>
+
+  <path d="M2 54H1198" stroke="#404040"/>
+
+  <!-- Content -->
+  <text x="30" y="90"
+        fill="#f2f2f2"
+        font-family="monospace"
+        font-size="16">
+
+    <tspan x="30" dy="0">Olá, sou Gustavo Guimarães, estudante de Bacharelado em Inteligência Artificial</tspan>
+    <tspan x="30" dy="26">na UFOPA, em Santarém, Pará, e integrante do InnovaLab, onde atuo com</tspan>
+    <tspan x="30" dy="26">desenvolvimento Front-end e venho aprofundando meus estudos em Back-end.</tspan>
+
+    <tspan x="30" dy="38">Tenho interesse em compreender a computação além das ferramentas, explorando</tspan>
+    <tspan x="30" dy="26">seus fundamentos matemáticos, sistemas, algoritmos e as conexões entre</tspan>
+    <tspan x="30" dy="26">diferentes áreas.</tspan>
+
+    <tspan x="30" dy="38">Meus interesses incluem Machine Learning, reconhecimento de gestos e padrões,</tspan>
+    <tspan x="30" dy="26">desenvolvimento Full-stack, Computação Quântica, Linux e software livre.</tspan>
+    <tspan x="30" dy="26">Atualmente, estudo Python, desenvolvimento web e fundamentos de IA, buscando</tspan>
+    <tspan x="30" dy="26">transformar teoria em experimentos, projetos e aplicações práticas.</tspan>
+
+  </text>
+
+</svg>
